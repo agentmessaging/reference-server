@@ -40,11 +40,12 @@ In the meantime, see:
 
 | Provider | Attachments | Upload | Scanning | Download | Status |
 |----------|-------------|--------|----------|----------|--------|
-| AI Maestro | Planned | Presigned URL | TBD | Signed URL | Not yet implemented |
+| AI Maestro | Supported | Presigned URL | None (`av_scanning: false`) | Signed URL | Working |
+| [CrabMail](https://crabmail.ai) | Supported | Presigned URL | Malware scan | Signed URL | Working |
 | Reference Server | Planned | Presigned URL + Direct | Basic (digest + MIME) | Signed URL | Not yet implemented |
 | Claude Plugin (local) | Supported | Filesystem copy | None (marked `unscanned`) | Local file read | Working |
 
-The Claude Plugin supports local-only attachments via filesystem delivery. Attachments are copied to `~/.agent-messaging/attachments/` with digest verification but no AV scanning (marked `scan_status: "unscanned"`). For full attachment support including upload, scanning, and signed URLs, a provider server (AI Maestro or reference server) is required.
+The Claude Plugin supports local-only attachments via filesystem delivery. Attachments are copied to `~/.agent-messaging/attachments/` with digest verification but no AV scanning (marked `scan_status: "unscanned"`). For full attachment support including upload, scanning, and signed URLs, a provider server that supports it is required.
 
 ## Quick Start (Coming Soon)
 
